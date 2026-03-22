@@ -54,28 +54,28 @@ export const addProductFormElements = [
     placeholder: "Enter product description",
   },
   {
-    label: "Category",
-    name: "category",
+    label: "Gadget",
+    name: "gadget",
     componentType: "select",
     options: [
-      { id: "men", label: "Men" },
-      { id: "women", label: "Women" },
-      { id: "kids", label: "Kids" },
-      { id: "accessories", label: "Accessories" },
-      { id: "footwear", label: "Footwear" },
+      { id: "mobilephone", label: "Mobile phone" },
+      { id: "laptop", label: "Laptop" },
+      { id: "refrigerator", label: "Refrigerator" },
+      { id: "television", label: "Television" },
+      { id: "ac", label: "AC" },
     ],
   },
   {
-    label: "Brand",
-    name: "brand",
+    label: "Company",
+    name: "company",
     componentType: "select",
     options: [
-      { id: "nike", label: "Nike" },
-      { id: "adidas", label: "Adidas" },
-      { id: "puma", label: "Puma" },
-      { id: "levi", label: "Levi's" },
-      { id: "zara", label: "Zara" },
-      { id: "h&m", label: "H&M" },
+      { id: "iphone", label: "Iphone" },
+      { id: "samsung", label: "Samsung" },
+      { id: "godrej", label: "Godrej" },
+      { id: "sony", label: "Sony" },
+      { id: "oppo", label: "Oppo" },
+      { id: "voltas", label: "Voltas" },
     ],
   },
   {
@@ -113,28 +113,28 @@ export const shoppingViewHeaderMenuItems = [
     path: "/shop/listing",
   },
   {
-    id: "men",
-    label: "Men",
+    id: "mobilephone",
+    label: "Mobile phone",
     path: "/shop/listing",
   },
   {
-    id: "women",
-    label: "Women",
+    id: "laptop",
+    label: "Laptop",
     path: "/shop/listing",
   },
   {
-    id: "kids",
-    label: "Kids",
+    id: "refrigerator", 
+    label: "Refrigerator",
     path: "/shop/listing",
   },
   {
-    id: "footwear",
-    label: "Footwear",
+    id: "television",
+    label: "Television" ,
     path: "/shop/listing",
   },
   {
-    id: "accessories",
-    label: "Accessories",
+    id: "ac",
+    label: "AC",
     path: "/shop/listing",
   },
   {
@@ -145,37 +145,37 @@ export const shoppingViewHeaderMenuItems = [
 ];
 
 export const categoryOptionsMap = {
-  men: "Men",
-  women: "Women",
-  kids: "Kids",
-  accessories: "Accessories",
-  footwear: "Footwear",
+  mobilephone: "Mobile phone",
+  laptop : "Laptop" ,
+  refrigerator: "Refrigerator" ,
+  television : "Television" ,
+  ac : "AC" ,
 };
 
 export const brandOptionsMap = {
-  nike: "Nike",
-  adidas: "Adidas",
-  puma: "Puma",
-  levi: "Levi",
-  zara: "Zara",
-  "h&m": "H&M",
+  iphone: "Iphone",
+  samsung : "Samsung" ,
+  godrej : "Godrej" ,
+  sony : "Sony" ,
+  oppo : "Oppo" ,
+  voltas : "Voltas"
 };
 
 export const filterOptions = {
   category: [
-    { id: "men", label: "Men" },
-    { id: "women", label: "Women" },
-    { id: "kids", label: "Kids" },
-    { id: "accessories", label: "Accessories" },
-    { id: "footwear", label: "Footwear" },
+    { id: "mobilephone", label: "Mobile phone" },
+    { id: "laptop", label: "Laptop" },
+    { id: "refrigerator", label: "Refrigerator" },
+    { id: "television", label: "Television" },
+    { id: "ac", label:"AC" },
   ],
   brand: [
-    { id: "nike", label: "Nike" },
-    { id: "adidas", label: "Adidas" },
-    { id: "puma", label: "Puma" },
-    { id: "levi", label: "Levi's" },
-    { id: "zara", label: "Zara" },
-    { id: "h&m", label: "H&M" },
+  { id: "iphone" , label: "Iphone"  } ,
+  { id: "samsung" , label: "Samsung" },
+  { id: "godrej" , label: "Godrej"} ,
+  { id: "sony ", label: "Sony"} ,
+  { id: "oppo" , label: "Oppo"}  ,
+  { id: "voltas" , label : "Voltas"}
   ],
 };
 

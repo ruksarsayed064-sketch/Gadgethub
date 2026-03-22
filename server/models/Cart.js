@@ -2,29 +2,29 @@ const mongoose = require("mongoose");
 
 const CartSchema = new mongoose.Schema(
   {
-    userId: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "User",
-      required: true,
-    },
-    items: [
+    userId: String,
+    cartItems: [
       {
-        productId: {
-          type: mongoose.Schema.Types.ObjectId,
-          ref: "Product",
-          required: true,
-        },
-        quantity: {
-          type: Number,
-          required: true,
-          min: 1,
-        },
+        productId: String,
+        title: String,
+        image: String,
+        price: Number,
+        salePrice: Number,
+        quantity: Number,
       },
     ],
+    serviceItems: [
+      {
+        serviceId: String,
+        serviceName: String,
+        serviceType: String,
+        price: Number,
+        quantity: Number,
+      },
+    ],
+    totalPrice: Number,
   },
-  {
-    timestamps: true,
-  }
+  { timestamps: true }
 );
 
 module.exports = mongoose.model("Cart", CartSchema);
